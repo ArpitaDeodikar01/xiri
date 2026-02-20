@@ -1,0 +1,20 @@
+Extract insurance policy details from the following text. Return ONLY valid JSON:
+
+{
+"policy_type": "",
+"sum_insured": 0,
+"waiting_period_months": 0,
+"copay_percent": 0,
+"room_rent_limit": 0,
+"exclusions": [],
+"sublimits": {},
+"coverage_years": 0,
+"premium_cost": 0,
+"no_claim_bonus": "",
+"refund_conditions": "",
+"company_name": "",
+"rating": "",
+"countries_valid": []
+}
+
+Text: {text}
